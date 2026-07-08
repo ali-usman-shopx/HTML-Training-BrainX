@@ -12,6 +12,34 @@
     
     <link rel="icon" type="image/x-icon" href="./assets/aua-candid-shot.jpeg" />
     
+    <script>
+        function applyTierListFormatting() {
+            let elements = document.getElementsByClassName("tier-rating");
+            for (let element in elements) {
+                switch (elements[element].innerHTML) {
+                    case "S":
+                        elements[element].style.backgroundColor = "#FF7F7F";
+                        break;
+                    case "A":
+                        elements[element].style.backgroundColor = "#FFBF7F";
+                        break;
+                    case "B":
+                        elements[element].style.backgroundColor = "#FFFF7F";
+                        break;
+                    case "C":
+                        elements[element].style.backgroundColor = "#7FFF7F";
+                        break;
+                    case "D":
+                        elements[element].style.backgroundColor = "#7F7FFF";
+                        break;
+                    case "F":
+                        elements[element].style.backgroundColor = "#FF7F7F";
+                        break;
+                }
+            }
+        }
+    </script>
+
     <style>
         .primary-indented {
             margin-left: 180px;
@@ -99,6 +127,7 @@
             border-collapse: collapse;
             border-spacing: 0;
         }
+
         td, th {
             border-top: 1px solid black;
             border-bottom: 1px solid black;
@@ -106,42 +135,12 @@
             padding: 8px;
             text-align: center;
         }
+
         tr:nth-child(even) {
             background-color: powderblue;
         }
 
-        .s-tier-rating {
-            background-color: #FF7F7F;
-            font-weight: bold;
-            font-size: 1.2em;
-        }
-
-        .a-tier-rating {
-            background-color: #FFBF7F;
-            font-weight: bold;
-            font-size: 1.2em;
-        }
-
-        .b-tier-rating {
-            background-color: #FFDF7F;
-            font-weight: bold;
-            font-size: 1.2em;
-        }
-
-        .c-tier-rating {
-            background-color: #FFFF7F;
-            font-weight: bold;
-            font-size: 1.2em;
-        }
-
-        .d-tier-rating {
-            background-color: #BFFF7F;
-            font-weight: bold;
-            font-size: 1.2em;
-        }
-
-        .f-tier-rating {
-            background-color: #7FFF7F;
+        .tier-rating {
             font-weight: bold;
             font-size: 1.2em;
         }
@@ -150,7 +149,6 @@
 
 <!-- TODO: 1 Add an Index page -->
 <!-- TODO: 2 Add an iframe -->
-<!-- TODO: 3 Add something with JS -->
 
 <body style="margin:0; padding:0;">
     <div style="margin:0; padding:0;">
@@ -248,17 +246,17 @@
             <tr>
                 <td>Red Dead Redemption 2</td>
                 <td>Rockstar Games</td>
-                <td class="s-tier-rating">S</td>
+                <td class="tier-rating">S</td>
             </tr>
             <tr>
                 <td>Detroit: Become Human</td>
                 <td>Quantic Dream</td>
-                <td class="s-tier-rating">S</td>
+                <td class="tier-rating">S</td>
             </tr>
             <tr>
                 <td>Ghost of Yotei</td>
                 <td>Sucker Punch</td>
-                <td class="a-tier-rating">A</td>
+                <td class="tier-rating">A</td>
             </tr>
         </table>
         <hr />
@@ -287,5 +285,10 @@
             <p style="font-weight: bold;">Copyright 2026</p>
         </footer>
     </div> -->
+
+    <!-- Call all JS functions that need to be called -->
+    <script>
+        applyTierListFormatting();
+    </script>
 </body>
 </html>
