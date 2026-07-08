@@ -13,6 +13,11 @@
     <link rel="icon" type="image/x-icon" href="./assets/aua-candid-shot.jpeg" />
     
     <style>
+        .primary-indented {
+            margin-left: 180px;
+            margin-right: 100px;
+        }
+
         .navbar {
             display: flex;
             flex-direction: row;
@@ -181,10 +186,15 @@
 
     <div style="display: flex; flex-direction: row; align-items: center; gap: 20px; margin-top: 20px; margin-left: 10px">
         <img style="border-radius: 150px;" src="./assets/aua-candid-shot.jpeg" alt="Me!" height="150" width="150"/>
-        <h1>Ali Usman</h1>
+        <div style="display: flex; flex-direction: column; gap: 5px;">
+            <h1 style="margin: 0;">Ali Usman</h1>
+            <h3 style="margin: 0;">Software Engineer</h3>
+            <code style="margin: 0;">.NET, SpringBoot, Angular, REACT</code>
+        </div>
     </div>
 
-    <div style="margin-left: 180px;">
+    <section class="primary-indented" style="margin-top: 0px;">
+        <h2 style="margin-top: 0px;">About Me</h2>
         <p>
             Heya! This is just a small page that I'm making for
             trainging purposes. It's always important to revisit
@@ -198,7 +208,10 @@
             able to solve rather <mark style="background-color: powderblue;">complex problems</mark> with relative ease
             making me a brilliant <strong>Software Engineer</strong>.
         </p>
+        <hr />
+    </section>
 
+    <section class="primary-indented">
         <h2>Hobbies</h2>
 
         <p>
@@ -219,11 +232,11 @@
         target="blank">
             <button class="btn-std" type="button">Click Me for a surprise ;)</button>
         </a>
-    </div>
+    </section>
 
-    <div style="margin-left: 180px; margin-top: 15px;">
+    <section class="primary-indented" style="margin-top: 15px;">
         <caption><h2 style="padding:0px;margin:0px;">Game Ratings:</h2></caption>
-        <table>
+        <table style="margin-bottom:15px;">
             <colgroup>
                 <col span="1" style="font-weight: bold;"/>
             </colgroup>
@@ -248,7 +261,8 @@
                 <td class="a-tier-rating">A</td>
             </tr>
         </table>
-    </div>
+        <hr />
+    </section>
 
     <!-- Using header, footer, section, article -->
     <!-- <div>
